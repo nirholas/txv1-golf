@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Compete to encode useful payloads in fewer bytes with reproducible scores.
+Wrap transaction resource numbers (payload bytes, accounts, instructions, compute units) in a hashed JSON envelope with a fixed Solana transaction v1 `transactionConfig` block and show its live byte count against the 4,096-byte limit. It has no scoring, leaderboard or reproducibility check.
 
 ## User flow
 

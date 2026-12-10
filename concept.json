@@ -2,7 +2,7 @@
   "slug": "txv1-golf",
   "name": "TXv1 Golf",
   "kind": "tooling",
-  "description": "Compete to encode useful payloads in fewer bytes with reproducible scores.",
+  "description": "Static browser tool that wraps transaction resource numbers (bytes, accounts, instructions, compute units) in a SHA-256 hashed JSON envelope with a fixed Solana v1 transactionConfig block and a live byte count against the 4,096-byte limit. It has no scoring or leaderboard.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,
